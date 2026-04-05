@@ -1,6 +1,6 @@
 # AZ-900 Azure Fundamentals — Study Materials
 
-Free study resources for the [AZ-900 Azure Fundamentals YouTube Series](VIDEO_PLAYLIST_LINK).
+Free study resources for the [AZ-900 Azure Fundamentals YouTube Series](https://www.youtube.com/@CloudwithFarooq).
 
 ## What's Inside
 
